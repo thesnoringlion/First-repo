@@ -1,0 +1,34 @@
+/* colorscheme branch: basic color variables and helpers */
+:root {
+  --bg: #0f1720;       /* dark background */
+  --fg: #e6eef6;       /* light foreground */
+  --accent: #7dd3fc;   /* cyan accent */
+  --muted: #94a3b8;    /* muted text */
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: var(--fg);
+  line-height: 1.5;
+  padding: 2rem;
+}
+
+h1, h2, h3 { color: var(--accent); margin: 0 0 0.5rem 0; }
+a { color: var(--accent); text-decoration: none; }
+
+.button {
+  display: inline-block;
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  background: linear-gradient(90deg, rgba(125,211,252,0.12), rgba(125,211,252,0.08));
+  color: var(--fg);
+  border: 1px solid rgba(125,211,252,0.18);
+}
+
+/* utility */
+.text-muted { color: var(--muted); }
+.container { max-width: 800px; margin: 0 auto; }
